@@ -6,6 +6,13 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		79D8F5FE2E0E87E400081D54 /* Starscream in Frameworks */ = {isa = PBXBuildFile; productRef = 79D8F5FD2E0E87E400081D54 /* Starscream */; };
+		79D8F6012E0E87FD00081D54 /* WSClient in Frameworks */ = {isa = PBXBuildFile; productRef = 79D8F6002E0E87FD00081D54 /* WSClient */; };
+		79D8F6032E0E87FD00081D54 /* WSCompression in Frameworks */ = {isa = PBXBuildFile; productRef = 79D8F6022E0E87FD00081D54 /* WSCompression */; };
+		79D8F6052E0E87FD00081D54 /* WSCore in Frameworks */ = {isa = PBXBuildFile; productRef = 79D8F6042E0E87FD00081D54 /* WSCore */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		79D8F5ED2E0E872D00081D54 /* DiscussionWSClientUpgradeFailed.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DiscussionWSClientUpgradeFailed.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -23,6 +30,10 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				79D8F6032E0E87FD00081D54 /* WSCompression in Frameworks */,
+				79D8F6052E0E87FD00081D54 /* WSCore in Frameworks */,
+				79D8F5FE2E0E87E400081D54 /* Starscream in Frameworks */,
+				79D8F6012E0E87FD00081D54 /* WSClient in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,6 +76,10 @@
 			);
 			name = DiscussionWSClientUpgradeFailed;
 			packageProductDependencies = (
+				79D8F5FD2E0E87E400081D54 /* Starscream */,
+				79D8F6002E0E87FD00081D54 /* WSClient */,
+				79D8F6022E0E87FD00081D54 /* WSCompression */,
+				79D8F6042E0E87FD00081D54 /* WSCore */,
 			);
 			productName = DiscussionWSClientUpgradeFailed;
 			productReference = 79D8F5ED2E0E872D00081D54 /* DiscussionWSClientUpgradeFailed.app */;
@@ -94,6 +109,10 @@
 			);
 			mainGroup = 79D8F5E42E0E872D00081D54;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				79D8F5FC2E0E87E400081D54 /* XCRemoteSwiftPackageReference "Starscream" */,
+				79D8F5FF2E0E87FD00081D54 /* XCRemoteSwiftPackageReference "swift-websocket" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 79D8F5EE2E0E872D00081D54 /* Products */;
 			projectDirPath = "";
@@ -321,6 +340,48 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		79D8F5FC2E0E87E400081D54 /* XCRemoteSwiftPackageReference "Starscream" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/daltoniam/Starscream";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 4.0.8;
+			};
+		};
+		79D8F5FF2E0E87FD00081D54 /* XCRemoteSwiftPackageReference "swift-websocket" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/hummingbird-project/swift-websocket";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.3.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		79D8F5FD2E0E87E400081D54 /* Starscream */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 79D8F5FC2E0E87E400081D54 /* XCRemoteSwiftPackageReference "Starscream" */;
+			productName = Starscream;
+		};
+		79D8F6002E0E87FD00081D54 /* WSClient */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 79D8F5FF2E0E87FD00081D54 /* XCRemoteSwiftPackageReference "swift-websocket" */;
+			productName = WSClient;
+		};
+		79D8F6022E0E87FD00081D54 /* WSCompression */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 79D8F5FF2E0E87FD00081D54 /* XCRemoteSwiftPackageReference "swift-websocket" */;
+			productName = WSCompression;
+		};
+		79D8F6042E0E87FD00081D54 /* WSCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 79D8F5FF2E0E87FD00081D54 /* XCRemoteSwiftPackageReference "swift-websocket" */;
+			productName = WSCore;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 79D8F5E52E0E872D00081D54 /* Project object */;
 }
